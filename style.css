@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #fff;
+    margin: 0;
+    padding-top: 50px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* SEARCH AREA */
+main p {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer-box {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color: #d1e2e2;
+    padding: 15px;
+    margin-top: 40px;
+    border: 1px solid #ccc;
+    font-size: 0.8em;
+}
+
+.col {
+    min-width: 150px;
+}
+
+.footer-box p {
+    margin: 5px 0;
+}
+
+/* LINKS */
+.footer-box a {
+    color: #0000ee;
+    text-decoration: underline;
+}
+
+.footer-box a:visited {
+    color: #551a8b;
+}
+
+/* BUTTONS */
+button {
+    margin: 3px;
+    padding: 3px 6px;
+    cursor: pointer;
+}
+
+/* EMAIL */
+input[type="email"] {
+    margin-top: 5px;
+    padding: 3px;
+    width: 140px;
+}
+
+/* COPYRIGHT */
+.copyright {
+    font-size: 0.7em;
+    margin-top: 20px;
+}
